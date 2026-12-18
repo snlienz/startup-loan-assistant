@@ -1,0 +1,309 @@
+{
+ "meta": {
+  "loan_type": "ei",
+  "application_date": "2026-12-20",
+  "privacy_mode": "placeholder",
+  "is_additional_loan": false,
+  "prior_loans": [],
+  "interest_rate": 0.02295
+ },
+ "business": {
+  "name": "阿德水電行",
+  "registration_type": "business",
+  "established_date": "2026-07-20",
+  "tax_registration_date": "2026-07-24",
+  "unified_no": "87654321",
+  "franchise": null,
+  "addresses": {
+   "registered": {
+    "zip": "813",
+    "address": "高雄市左營區範例街 8 號",
+    "phone": "",
+    "rented": true,
+    "ping": 6,
+    "rent": 8000
+   },
+   "operating": {
+    "zip": "813",
+    "address": "高雄市左營區範例街 8 號",
+    "phone": "",
+    "rented": true,
+    "ping": 6,
+    "rent": 8000
+   }
+  },
+  "main_products": "住家及店面水電配線、管線修繕",
+  "employees": 1,
+  "planned_hires": 0,
+  "business_items": [
+   "E601010 電器承裝業",
+   "E601020 電器安裝業",
+   "IZ99990 其他工商服務業",
+   "ZZ99999 除許可業務外，得經營法令非禁止或限制之業務"
+  ],
+  "owner_registered_date": "2026-07-20",
+  "owner_tax_registered_date": "2026-07-24"
+ },
+ "owner": {
+  "name": "王阿德",
+  "sex": "M",
+  "birth_date": "1986-03-15",
+  "nationality": "citizen",
+  "outlying_island": false,
+  "id_no": null,
+  "phone": "",
+  "mobile": "0900-000-101",
+  "email": "example@example.com",
+  "marital": "married",
+  "household_address": null,
+  "mailing_address": {
+   "zip": "403",
+   "address": "臺中市西區範例路 1 號"
+  },
+  "contacts": [
+   {
+    "name": "王大德",
+    "relation": "兄弟",
+    "phone": "0900-000-103"
+   }
+  ],
+  "unemployment_period": "<1m",
+  "identity": "一般身分",
+  "other_identities": [],
+  "education": "高中職",
+  "experience": [
+   {
+    "employer": "範例機電工程公司",
+    "title": "水電技術員",
+    "start": "2012-08",
+    "end": "2026-06"
+   }
+  ],
+  "training": [
+   {
+    "org": "範例職訓中心",
+    "category": "室內配線乙級",
+    "start": "2011-03",
+    "end": "2011-07",
+    "proof": "技術士證"
+   }
+  ],
+  "course": {
+   "hours": 18,
+   "completed_date": "2026-06-10"
+  },
+  "insurance": {
+   "ever_employment_insurance": true,
+   "last_insured_end": "2026-06-30",
+   "insured_at_registration": false
+  },
+  "other_business_roles": false,
+  "public_official": false,
+  "spouse": {
+   "name": "陳小美",
+   "id_no": null,
+   "job": "會計",
+   "phone": "",
+   "mobile": "0900-000-102"
+  }
+ },
+ "finance": {
+  "source": "403",
+  "owner_salary_included": true,
+  "note": "115 年 7 月設立，115 年 12 月起為預估值。",
+  "months": [
+   {
+    "month": "2026-07",
+    "revenue": 95000,
+    "cost": 28500,
+    "expenses": 72000,
+    "estimated": false
+   },
+   {
+    "month": "2026-08",
+    "revenue": 110000,
+    "cost": 33000,
+    "expenses": 72000,
+    "estimated": false
+   },
+   {
+    "month": "2026-09",
+    "revenue": 128000,
+    "cost": 38400,
+    "expenses": 72000,
+    "estimated": false
+   },
+   {
+    "month": "2026-10",
+    "revenue": 135000,
+    "cost": 40500,
+    "expenses": 72000,
+    "estimated": false
+   },
+   {
+    "month": "2026-11",
+    "revenue": 150000,
+    "cost": 45000,
+    "expenses": 72000,
+    "estimated": false
+   },
+   {
+    "month": "2026-12",
+    "revenue": 152000,
+    "cost": 45600,
+    "expenses": 72000,
+    "estimated": true
+   },
+   {
+    "month": "2027-01",
+    "revenue": 160000,
+    "cost": 48000,
+    "expenses": 72000,
+    "estimated": true
+   },
+   {
+    "month": "2027-02",
+    "revenue": 165000,
+    "cost": 49500,
+    "expenses": 72000,
+    "estimated": true
+   },
+   {
+    "month": "2027-03",
+    "revenue": 172000,
+    "cost": 51600,
+    "expenses": 72000,
+    "estimated": true
+   },
+   {
+    "month": "2027-04",
+    "revenue": 176000,
+    "cost": 52800,
+    "expenses": 72000,
+    "estimated": true
+   },
+   {
+    "month": "2027-05",
+    "revenue": 182000,
+    "cost": 54600,
+    "expenses": 72000,
+    "estimated": true
+   },
+   {
+    "month": "2027-06",
+    "revenue": 190000,
+    "cost": 57000,
+    "expenses": 72000,
+    "estimated": true
+   }
+  ]
+ },
+ "funding": {
+  "rosca": 0,
+  "relatives": 0,
+  "bank": 0,
+  "other": null,
+  "pending_other_loan": null
+ },
+ "debts": {
+  "credit_report_date": "2026-12-08",
+  "none": false,
+  "items": [
+   {
+    "kind": "動產貸款",
+    "amount": 356000,
+    "purpose": "工程用貨車",
+    "monthly": 9800
+   }
+  ]
+ },
+ "existing_equipment": [
+  {
+   "item": "二手工程用貨車",
+   "qty": 1,
+   "unit": "輛",
+   "unit_price": 420000,
+   "note": "二手購入"
+  },
+  {
+   "item": "電動工具組",
+   "qty": 1,
+   "unit": "組",
+   "unit_price": 60000,
+   "note": ""
+  }
+ ],
+ "equipment_to_buy": [
+  {
+   "item": "管路攝影檢測機",
+   "qty": 1,
+   "unit": "台",
+   "unit_price": 135000,
+   "note": "",
+   "quote": {
+    "title": "阿德水電行",
+    "online": false
+   }
+  },
+  {
+   "item": "高壓通管機",
+   "qty": 1,
+   "unit": "台",
+   "unit_price": 98000,
+   "note": "",
+   "quote": {
+    "title": "王阿德",
+    "online": false
+   }
+  }
+ ],
+ "working_capital": [
+  {
+   "item": "倉庫租金",
+   "category": "rent",
+   "qty": 1,
+   "unit": "間",
+   "unit_price": 8000,
+   "months": 3,
+   "note": "",
+   "proof": "租約"
+  },
+  {
+   "item": "助理薪資",
+   "category": "salary",
+   "qty": 1,
+   "unit": "人",
+   "unit_price": 32000,
+   "months": 3,
+   "note": "",
+   "proof": "薪資轉帳證明"
+  },
+  {
+   "item": "線材管料進貨",
+   "category": "purchase",
+   "qty": 1,
+   "unit": "批",
+   "unit_price": 45000,
+   "months": 3,
+   "note": "",
+   "proof": "過去進貨單據"
+  }
+ ],
+ "loan": {
+  "amount": 488000,
+  "years": 7,
+  "bank": "合作金庫商業銀行",
+  "branch": "範例",
+  "purpose_text": "購置管路攝影檢測機與高壓通管機，承接漏水檢測與通管案件，預計每月多接 6–8 件；週轉金支應 3 個月倉庫租金、助理薪資與材料。"
+ },
+ "plan": {
+  "products": "1. 住家水電修繕（約占營收 60%）：每次 1,500–8,000 元\n2. 店面配線工程（約 30%）：每案 20,000–120,000 元\n3. 漏水檢測（約 10%）：每次 3,000–6,000 元\n材料成本約 30%。",
+  "hours": "週一至週六 8:00–18:00，緊急維修 24 小時；尖峰為梅雨季與年節前。",
+  "customers": "前公司合作的 3 家物業管理公司；左營、鼓山社區住戶。",
+  "partnership": "",
+  "market": "高雄市左營、鼓山老舊公寓與店面；依工時加材料定價；網路評價、物業合作與口碑。",
+  "outlook": "第 1 年建立檢測服務；第 2 年與物業簽年約；第 3 年增聘 1 名技術員。",
+  "repayment": "預估第 1 年平均每月營業利潤約 3.4 萬元，為每月還款約 6,300 元的 5 倍以上。",
+  "autobiography": "高職電機科畢業後在機電工程公司擔任水電技術員約 14 年，持有室內配線乙級證照。2026 年 6 月離職創業，主打老舊公寓的檢測與修繕。"
+ }
+}

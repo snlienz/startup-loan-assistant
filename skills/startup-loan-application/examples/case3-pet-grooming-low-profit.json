@@ -1,0 +1,317 @@
+{
+ "meta": {
+  "loan_type": "micro",
+  "application_date": "2026-12-20",
+  "privacy_mode": "placeholder",
+  "is_additional_loan": false,
+  "prior_loans": [],
+  "interest_rate": 0.02295
+ },
+ "business": {
+  "name": "毛孩美容坊",
+  "registration_type": "business",
+  "established_date": "2025-09-01",
+  "tax_registration_date": "2025-09-05",
+  "unified_no": "11223344",
+  "franchise": null,
+  "addresses": {
+   "registered": {
+    "zip": "300",
+    "address": "新竹市東區範例路 3 號",
+    "phone": "(03)500-0000",
+    "rented": true,
+    "ping": 20,
+    "rent": 40000
+   },
+   "operating": {
+    "zip": "300",
+    "address": "新竹市東區範例路 3 號",
+    "phone": "(03)500-0000",
+    "rented": true,
+    "ping": 20,
+    "rent": 40000
+   }
+  },
+  "main_products": "犬貓洗澡、美容造型",
+  "employees": 1,
+  "planned_hires": 0,
+  "business_items": [
+   "J802010 寵物美容業",
+   "F213990 其他機械器具零售業",
+   "ZZ99999 除許可業務外，得經營法令非禁止或限制之業務"
+  ]
+ },
+ "owner": {
+  "name": "張毛毛",
+  "sex": "M",
+  "birth_date": "1978-08-20",
+  "nationality": "citizen",
+  "outlying_island": false,
+  "id_no": null,
+  "phone": "",
+  "mobile": "0900-000-201",
+  "email": "example@example.com",
+  "marital": "single",
+  "household_address": null,
+  "mailing_address": {
+   "zip": "300",
+   "address": "新竹市東區範例路 3 號"
+  },
+  "contacts": [
+   {
+    "name": "張媽媽",
+    "relation": "母子",
+    "phone": "0900-000-202"
+   }
+  ],
+  "unemployment_period": "<1m",
+  "identity": "一般身分",
+  "other_identities": [],
+  "education": "大學",
+  "experience": [
+   {
+    "employer": "範例寵物美容中心",
+    "title": "寵物美容師",
+    "start": "2016-04",
+    "end": "2025-08"
+   }
+  ],
+  "training": [
+   {
+    "org": "範例寵物美容協會",
+    "category": "寵物美容C級",
+    "start": "2015-09",
+    "end": "2016-01",
+    "proof": "協會證書"
+   }
+  ],
+  "course": {
+   "hours": 18,
+   "completed_date": "2026-04-12"
+  },
+  "insurance": {
+   "ever_employment_insurance": true,
+   "last_insured_end": "2025-08-31",
+   "insured_at_registration": false
+  },
+  "other_business_roles": false,
+  "public_official": false
+ },
+ "finance": {
+  "source": "401",
+  "owner_salary_included": true,
+  "note": "",
+  "months": [
+   {
+    "month": "2025-10",
+    "revenue": 88000,
+    "cost": 13200,
+    "expenses": 76000,
+    "estimated": false
+   },
+   {
+    "month": "2025-11",
+    "revenue": 90000,
+    "cost": 13500,
+    "expenses": 76000,
+    "estimated": false
+   },
+   {
+    "month": "2025-12",
+    "revenue": 92000,
+    "cost": 13800,
+    "expenses": 76000,
+    "estimated": false
+   },
+   {
+    "month": "2026-01",
+    "revenue": 95000,
+    "cost": 14250,
+    "expenses": 76000,
+    "estimated": false
+   },
+   {
+    "month": "2026-02",
+    "revenue": 96000,
+    "cost": 14400,
+    "expenses": 76000,
+    "estimated": false
+   },
+   {
+    "month": "2026-03",
+    "revenue": 98000,
+    "cost": 14700,
+    "expenses": 76000,
+    "estimated": false
+   },
+   {
+    "month": "2026-04",
+    "revenue": 99000,
+    "cost": 14850,
+    "expenses": 76000,
+    "estimated": false
+   },
+   {
+    "month": "2026-05",
+    "revenue": 100000,
+    "cost": 15000,
+    "expenses": 76000,
+    "estimated": false
+   },
+   {
+    "month": "2026-06",
+    "revenue": 102000,
+    "cost": 15300,
+    "expenses": 76000,
+    "estimated": false
+   },
+   {
+    "month": "2026-07",
+    "revenue": 103000,
+    "cost": 15450,
+    "expenses": 76000,
+    "estimated": false
+   },
+   {
+    "month": "2026-08",
+    "revenue": 104000,
+    "cost": 15600,
+    "expenses": 76000,
+    "estimated": false
+   },
+   {
+    "month": "2026-09",
+    "revenue": 106000,
+    "cost": 15900,
+    "expenses": 76000,
+    "estimated": false
+   }
+  ]
+ },
+ "funding": {
+  "rosca": 0,
+  "relatives": 0,
+  "bank": 0,
+  "other": null,
+  "pending_other_loan": null
+ },
+ "debts": {
+  "credit_report_date": "2026-12-05",
+  "none": false,
+  "items": [
+   {
+    "kind": "信用卡",
+    "amount": 12350,
+    "purpose": "日常開支",
+    "monthly": 12350
+   }
+  ]
+ },
+ "existing_equipment": [
+  {
+   "item": "寵物美容桌",
+   "qty": 2,
+   "unit": "張",
+   "unit_price": 25000,
+   "note": ""
+  },
+  {
+   "item": "吹水機",
+   "qty": 2,
+   "unit": "台",
+   "unit_price": 18000,
+   "note": ""
+  },
+  {
+   "item": "店面裝潢",
+   "qty": 1,
+   "unit": "式",
+   "unit_price": 350000,
+   "note": ""
+  }
+ ],
+ "equipment_to_buy": [
+  {
+   "item": "電動美容桌",
+   "qty": 3,
+   "unit": "張",
+   "unit_price": 60000,
+   "note": "",
+   "quote": {
+    "title": "毛孩美容坊",
+    "online": false
+   }
+  },
+  {
+   "item": "寵物烘毛箱",
+   "qty": 2,
+   "unit": "台",
+   "unit_price": 150000,
+   "note": "",
+   "quote": {
+    "title": "毛孩美容坊",
+    "online": false
+   }
+  },
+  {
+   "item": "店面重新裝潢",
+   "qty": 1,
+   "unit": "式",
+   "unit_price": 600000,
+   "note": "",
+   "quote": {
+    "title": "毛孩美容坊",
+    "online": false
+   }
+  }
+ ],
+ "working_capital": [
+  {
+   "item": "店面租金",
+   "category": "rent",
+   "qty": 1,
+   "unit": "間",
+   "unit_price": 40000,
+   "months": 3,
+   "note": "",
+   "proof": "租約"
+  },
+  {
+   "item": "美容師薪資",
+   "category": "salary",
+   "qty": 1,
+   "unit": "人",
+   "unit_price": 33000,
+   "months": 3,
+   "note": "",
+   "proof": "薪資轉帳證明"
+  },
+  {
+   "item": "洗劑耗材進貨",
+   "category": "purchase",
+   "qty": 1,
+   "unit": "批",
+   "unit_price": 15000,
+   "months": 3,
+   "note": "",
+   "proof": "過去進貨單據"
+  }
+ ],
+ "loan": {
+  "amount": 1344000,
+  "years": 7,
+  "bank": "臺灣中小企業銀行",
+  "branch": "範例",
+  "purpose_text": "汰換美容桌與烘毛箱並重新裝潢，增加同時服務的寵物數量。"
+ },
+ "plan": {
+  "products": "1. 犬貓洗澡（約占營收 60%）：600–1,200 元\n2. 美容造型（約 40%）：1,200–2,500 元\n洗劑耗材成本約 15%。",
+  "hours": "週二至週日 10:00–19:00，週末為尖峰。",
+  "customers": "現有會員約 250 位，每月回訪率約 6 成。",
+  "partnership": "",
+  "market": "新竹市東區小型犬飼主；依犬種體型定價；預約制與社群行銷。",
+  "outlook": "第 1 年擴充設備；第 2 年推出到府洗澡；第 3 年增設寵物用品販售。",
+  "repayment": "以營業收入按月攤還。",
+  "autobiography": "在寵物美容中心擔任美容師約 9 年，2025 年 9 月開設自己的美容坊。"
+ }
+}
