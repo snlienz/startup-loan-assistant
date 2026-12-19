@@ -6,14 +6,18 @@
 
 結束代碼：0＝全部通過；1＝有品質問題（陪學員修正後重跑）；2＝資格不符（不能申請這種貸款）。
 日期一律用西元 YYYY-MM-DD（月份用 YYYY-MM），產出文件時才轉民國年。
-規則依據 references/rules.md，查核日期見 RULES_CHECKED。
+規則依據 references/rules.md，查核日期見 references/laws/laws.json 的 rules_checked。
 """
 import json
 import re
 import sys
 from datetime import date
+from pathlib import Path
 
-RULES_CHECKED = "115-12-18"
+# 查核日期統一記在版本清單 references/laws/laws.json，不要在這裡寫死
+RULES_CHECKED = json.loads(
+    (Path(__file__).resolve().parent.parent / "references" / "laws" / "laws.json").read_text(encoding="utf-8")
+)["rules_checked"]
 DEFAULT_RATE = 0.02295          # 年利率，機動，使用前請學員確認
 MAX_LOAN = {"normal": 2_000_000, "tax_only": 500_000}
 MAX_EMPLOYEES = 4

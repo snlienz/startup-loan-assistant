@@ -14,7 +14,7 @@ description: Use when a user in Taiwan wants to apply for, check eligibility for
 ## 開始前必說的三件事
 
 1. **免責**：本工具不是勞動部官方工具，核貸與否以審查會議與承貸銀行為準。
-2. **規則日期**：資格、利率、補貼規則查核於 115-12-18，請使用者留意官網有無新公告。
+2. **規則日期**：資格、利率、補貼規則的查核日期，以 `references/laws/laws.json` 的 `rules_checked` 為準（`python3 scripts/laws.py show` 可列出），請使用者留意官網有無新公告。
 3. **個資選擇**：身分證字號、配偶身分證字號、戶籍地址要由你填入（`full`），還是留白、印出後自己手寫（`placeholder`，預設）？驗證只需要生日、性別、各項日期。
 
 ## 流程

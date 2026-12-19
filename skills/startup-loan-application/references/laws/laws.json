@@ -1,0 +1,61 @@
+{
+  "rules_checked": "115-12-18",
+  "laws": [
+    {
+      "id": "micro",
+      "name": "微型創業鳳凰貸款要點",
+      "url": "https://beboss.wda.gov.tw/cp.aspx?n=8",
+      "file": "micro.md",
+      "effective": "115-08-01",
+      "amended": "115-07-30",
+      "latest_history": "中華民國一百十五年七月三十日勞動部勞動發創字第1150509757號令修正發布全文28點；並自一百十五年八月一日生效",
+      "articles": 28,
+      "sha256": "afa9d050ec7e4100838ad44c9275ada9c7b795a61f36c63b700b2b9afc5c7bd7",
+      "snapshot": "115-12-19"
+    },
+    {
+      "id": "ei",
+      "name": "就業保險失業者創業協助辦法",
+      "url": "https://beboss.wda.gov.tw/cp.aspx?n=32",
+      "file": "ei.md",
+      "effective": "115-08-01",
+      "amended": "115-06-10",
+      "latest_history": "中華民國一百十五年六月十日勞動部勞動發創字第1150507318號令修正發布全文33條",
+      "articles": 33,
+      "sha256": "56b8109d513cbfd37282164cd95c41e95652831d848627ead3fc8b939b82c3c0",
+      "snapshot": "115-12-19"
+    },
+    {
+      "id": "senior",
+      "name": "失業中高齡者及高齡者創業貸款及利息補貼要點",
+      "url": "https://beboss.wda.gov.tw/cp.aspx?n=210",
+      "file": "senior.md",
+      "effective": "114-06-20",
+      "amended": "114-06-20",
+      "latest_history": "中華民國一百十四年六月二十日勞動部勞動發創字第1140508542號令修正發布第19點；並自即日生效",
+      "articles": 24,
+      "sha256": "c55ab88eaad1ac2017208648e6bde1d463446be669a254775df902cbdb3c888b",
+      "snapshot": "115-12-19"
+    }
+  ],
+  "forms": [
+    {
+      "id": "micro",
+      "version": "115-08-03",
+      "note": "自 115-08-01 適用",
+      "source": "https://beboss.wda.gov.tw/News_Content.aspx?n=141&s=17629"
+    },
+    {
+      "id": "ei",
+      "version": "115-08-03",
+      "note": "自 115-08-01 適用",
+      "source": "https://beboss.wda.gov.tw/News.aspx?n=141&sms=9113"
+    },
+    {
+      "id": "senior",
+      "version": "114-06-23",
+      "note": "申請書、計畫書、切結書合併一檔",
+      "source": "https://beboss.wda.gov.tw/News_Content.aspx?n=141&s=17126"
+    }
+  ]
+}

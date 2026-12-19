@@ -26,12 +26,14 @@
 |---|---|
 | `SKILL.md` | 流程與行為規則 |
 | `references/rules.md` | 三種貸款的資格、額度、利率、補貼，以及審查實務提醒（附來源與查核日期） |
+| `references/laws/` | 三種貸款的法規全文快照與版本清單 `laws.json`（含查核日期、申請書版本） |
 | `references/data-schema.md` | `申請資料.json` 欄位說明 |
 | `scripts/validate.py` | 資格與品質驗證、財務與月還款試算 |
 | `scripts/build_plan.py` | 把申請資料轉成填寫計畫 |
 | `scripts/fill_docx.py`、`scripts/docx_ops.py` | 依標籤文字填寫 .docx；找不到標籤就不輸出 |
 | `scripts/inspect_docx.py` | 判斷範本種類、列出標籤、核對勾選結果 |
 | `scripts/checklist.py` | 產生送件前待辦清單 |
+| `scripts/laws.py` | 擷取法規全文、比對條文是否變動 |
 | `examples/` | 虛擬測試案例 |
 
 ### 測試案例（皆為虛擬資料）
@@ -52,8 +54,11 @@ python3 scripts/fill_docx.py ../../申請書/微型創業鳳凰貸款申請書\(
 
 ### 規則更新
 
-勞動部改版時，需要更新兩個地方：
+先跑 `python3 scripts/laws.py snapshot` 檢查法規條文有沒有變動，完整步驟見 [references/laws/README.md](startup-loan-application/references/laws/README.md)。
+
+勞動部改版時，需要更新：
 - `references/rules.md`
-- `scripts/validate.py` 開頭的常數：`RULES_CHECKED`、`DEFAULT_RATE`、`MAX_LOAN`
+- `scripts/validate.py` 開頭的常數：`DEFAULT_RATE`、`MAX_LOAN` 等
+- `references/laws/laws.json` 的 `rules_checked`（查核日期只記在這裡，validate.py 會讀它）
 
 範本改版時通常不用改程式。`fill_docx.py` 會指出找不到的標籤，skill 會依新範本修正 `plan.json`。

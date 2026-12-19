@@ -24,7 +24,7 @@
 | 欄位 | 說明 |
 |---|---|
 | `name` | 事業名稱全銜，要和登記文件完全一致 |
-| `registration_type` | `company`、`business`（商業登記）、`llp`（有限合夥；senior 沒有這個選項）、`filing`（立案）、`tax_only`（小規模商業，只辦稅籍登記；額度上限 50 萬） |
+| `registration_type` | `company`、`business`（商業登記）、`llp`（有限合夥；senior 沒有這個選項）、`filing`（立案）、`tax_only`（依商業登記法第五條得免申請商業登記的小規模商業，例如攤販、家庭手工業、民宿；只有稅籍登記；額度上限 50 萬） |
 | `small_business_kind` | 只用於 `tax_only`，填範本上的原文：攤販、家庭農林漁牧業者、家庭手工業者、民宿經營者、每月銷售額未達營業稅起徵點者 |
 | `established_date` | 設立登記日：**政府核准公文的發文日期** |
 | `tax_registration_date` | 稅籍登記日 |
