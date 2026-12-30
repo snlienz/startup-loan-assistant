@@ -237,8 +237,9 @@ def build(data):
     else:
         P.add("check", option="已婚")
         sp = owner.get("spouse") or {}
-        P.add("fill_blanks", anchor="配偶姓名：", blank=r"_{2,}", values=[sp.get("name"), sp.get("id_no") if full else None])
-        P.add("fill_blanks", anchor="（職業：", blank=r"_{2,}", values=[sp.get("job"), sp.get("phone"), sp.get("mobile")])
+        gap = lambda v: f"{v}　" if v else None     # 範本的下一個標籤緊接在空格後面，補一格避免黏在一起
+        P.add("fill_blanks", anchor="配偶姓名：", blank=r"_{2,}", values=[gap(sp.get("name")), sp.get("id_no") if full else None])
+        P.add("fill_blanks", anchor="（職業：", blank=r"_{2,}", values=[gap(sp.get("job")), gap(sp.get("phone")), sp.get("mobile")])
     if full and owner.get("household_address"):
         P.add("cell", label="戶籍地址", values=[addr(owner["household_address"], False)])
     if owner.get("mailing_address"):

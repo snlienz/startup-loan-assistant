@@ -171,6 +171,9 @@ class FillForms(Base):
         doc = Document(str(found[0]))
         self.assertEqual(apply_ops(doc, build_plan.build(data)), [])
         for r in doc.element.body.iter(W_R):
+            if run_text(r).startswith("註：1") or run_text(r).startswith("註：事業"):
+                size = r.find(qn("w:rPr") + "/" + qn("w:sz"))
+                self.assertTrue(size is None or int(size.get(qn("w:val"))) >= 20, "財務分析的註解字級太小")
             if run_text(r).strip():
                 self.assertIsNone(r.find(qn("w:rPr") + "/" + qn("w:highlight")), f"填入的字有螢光標示：{run_text(r)[:20]}")
             color = r.find(qn("w:rPr") + "/" + qn("w:color"))
@@ -190,6 +193,11 @@ class FillForms(Base):
                 self.assertIn("■其他機車分期，金額36,000元，用途外送用，月還3,000元", text)
                 self.assertIn("月還當月繳清元", text)
                 self.assertIn("■信用卡未繳清金額50,000元", text)
+
+    def test_spouse_line_is_spaced(self):
+        text = self.fill(load(EI), "就業保險")
+        self.assertIn("配偶姓名：陳小美　國民身分證統一編號", text)
+        self.assertIn("職業：會計　聯絡電話", text)
 
     def test_checklist(self):
         for name in (MICRO, EI, SENIOR):

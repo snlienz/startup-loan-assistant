@@ -106,6 +106,16 @@ def _drop_format(r, *tags):
             rpr.remove(el)
 
 
+def _ensure_readable(p, min_half_pt=20, size="22"):
+    """範本用來留間距的空白段落字級可能只有 6pt；填入文字後小於 10pt 的改成 11pt（w:sz 單位是半點）。"""
+    for r in para_runs(p):
+        rpr = r.find(qn("w:rPr"))
+        for tag in ("w:sz", "w:szCs"):
+            el = None if rpr is None else rpr.find(qn(tag))
+            if el is not None and int(el.get(qn("w:val"))) < min_half_pt:
+                el.set(qn("w:val"), size)
+
+
 def replace_span(p, start, end, new_text):
     """把段落文字 [start, end) 換成 new_text，保留起點所在 run 的格式。"""
     runs = para_runs(p)
@@ -380,7 +390,9 @@ def op_append_para(body, op):
     empties = [p for p in cell_paras(tc) if not para_text(p).strip()]
     for line in lines:
         if empties:
-            set_para_text(empties.pop(0), line)
+            target = empties.pop(0)
+            set_para_text(target, line)
+            _ensure_readable(target)
         else:
             last = cell_paras(tc)[-1]
             newp = copy.deepcopy(last)
