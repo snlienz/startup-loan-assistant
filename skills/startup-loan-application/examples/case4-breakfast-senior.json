@@ -1,0 +1,327 @@
+{
+ "meta": {
+  "loan_type": "senior",
+  "application_date": "2026-12-20",
+  "privacy_mode": "placeholder",
+  "is_additional_loan": false,
+  "prior_loans": []
+ },
+ "business": {
+  "name": "安心早餐店",
+  "registration_type": "business",
+  "established_date": "2026-06-15",
+  "tax_registration_date": "2026-06-18",
+  "unified_no": "87654321",
+  "franchise": null,
+  "addresses": {
+   "registered": {
+    "zip": "700",
+    "address": "臺南市中西區範例街 8 號",
+    "phone": "(06)200-0000",
+    "rented": true,
+    "ping": 18,
+    "rent": 22000
+   },
+   "operating": {
+    "zip": "700",
+    "address": "臺南市中西區範例街 8 號",
+    "phone": "(06)200-0000",
+    "rented": true,
+    "ping": 18,
+    "rent": 22000
+   }
+  },
+  "main_products": "中西式早餐、飲品",
+  "employees": 1,
+  "planned_hires": 0,
+  "business_items": [
+   "F501060 餐館業",
+   "F501030 飲料店業",
+   "ZZ99999 除許可業務外，得經營法令非禁止或限制之業務"
+  ]
+ },
+ "owner": {
+  "name": "陳安心",
+  "sex": "M",
+  "birth_date": "1974-08-15",
+  "nationality": "citizen",
+  "outlying_island": false,
+  "id_no": null,
+  "phone": "(06)200-0000",
+  "mobile": "0900-000-011",
+  "email": "example@example.com",
+  "marital": "single",
+  "household_address": null,
+  "mailing_address": {
+   "zip": "700",
+   "address": "臺南市中西區範例街 8 號"
+  },
+  "contacts": [
+   {
+    "name": "陳平安",
+    "relation": "兄弟",
+    "phone": "0900-000-012"
+   }
+  ],
+  "unemployment_period": "<1m",
+  "other_identities": [],
+  "education": "高中職",
+  "experience": [
+   {
+    "employer": "範例連鎖早餐店",
+    "title": "店長",
+    "start": "2012-04",
+    "end": "2026-05"
+   }
+  ],
+  "training": [
+   {
+    "org": "範例職訓中心",
+    "category": "中式麵食加工丙級",
+    "start": "2025-03",
+    "end": "2025-06",
+    "proof": "技術士證"
+   }
+  ],
+  "course": {
+   "hours": 18,
+   "completed_date": "2026-05-20"
+  },
+  "insurance": {
+   "ever_employment_insurance": true,
+   "last_insured_end": "2026-05-31",
+   "insured_at_registration": false
+  },
+  "other_business_roles": false,
+  "public_official": false,
+  "youth_partner": {
+   "name": "黃小青",
+   "relation": "前同事",
+   "phone": "0900-000-013",
+   "birth_date": "1999-02-10",
+   "is_relative": false
+  }
+ },
+ "finance": {
+  "source": "內帳及存摺",
+  "owner_salary_included": true,
+  "note": "事業於 115 年 6 月設立，自 115 年 7 月起正常營運，以該月為首月；115 年 12 月起為預估。",
+  "first_month_note_needed": true,
+  "months": [
+   {
+    "month": "2026-07",
+    "revenue": 185000,
+    "cost": 66600,
+    "expenses": 103000,
+    "estimated": false
+   },
+   {
+    "month": "2026-08",
+    "revenue": 196000,
+    "cost": 70560,
+    "expenses": 103000,
+    "estimated": false
+   },
+   {
+    "month": "2026-09",
+    "revenue": 208000,
+    "cost": 74880,
+    "expenses": 103000,
+    "estimated": false
+   },
+   {
+    "month": "2026-10",
+    "revenue": 214000,
+    "cost": 77040,
+    "expenses": 103000,
+    "estimated": false
+   },
+   {
+    "month": "2026-11",
+    "revenue": 223000,
+    "cost": 80280,
+    "expenses": 103000,
+    "estimated": false
+   },
+   {
+    "month": "2026-12",
+    "revenue": 228000,
+    "cost": 82080,
+    "expenses": 103000,
+    "estimated": true
+   },
+   {
+    "month": "2027-01",
+    "revenue": 234000,
+    "cost": 84240,
+    "expenses": 103000,
+    "estimated": true
+   },
+   {
+    "month": "2027-02",
+    "revenue": 226000,
+    "cost": 81360,
+    "expenses": 103000,
+    "estimated": true
+   },
+   {
+    "month": "2027-03",
+    "revenue": 240000,
+    "cost": 86400,
+    "expenses": 103000,
+    "estimated": true
+   },
+   {
+    "month": "2027-04",
+    "revenue": 246000,
+    "cost": 88560,
+    "expenses": 103000,
+    "estimated": true
+   },
+   {
+    "month": "2027-05",
+    "revenue": 252000,
+    "cost": 90720,
+    "expenses": 103000,
+    "estimated": true
+   },
+   {
+    "month": "2027-06",
+    "revenue": 258000,
+    "cost": 92880,
+    "expenses": 103000,
+    "estimated": true
+   }
+  ]
+ },
+ "funding": {
+  "rosca": 0,
+  "relatives": 0,
+  "bank": 0,
+  "other": null,
+  "pending_other_loan": null
+ },
+ "debts": {
+  "credit_report_date": "2026-12-10",
+  "credit_issues": [],
+  "none": false,
+  "items": [
+   {
+    "kind": "信用卡",
+    "amount": 8600,
+    "purpose": "家庭開支",
+    "monthly": "當月繳清"
+   },
+   {
+    "kind": "其他",
+    "name": "機車分期",
+    "amount": 36000,
+    "purpose": "外送用機車",
+    "monthly": 3000
+   }
+  ]
+ },
+ "existing_equipment": [
+  {
+   "item": "煎檯",
+   "qty": 1,
+   "unit": "台",
+   "unit_price": 38000,
+   "note": ""
+  },
+  {
+   "item": "冷藏冰箱",
+   "qty": 1,
+   "unit": "台",
+   "unit_price": 30000,
+   "note": "二手購入"
+  },
+  {
+   "item": "桌椅",
+   "qty": 8,
+   "unit": "組",
+   "unit_price": 3500,
+   "note": ""
+  },
+  {
+   "item": "廣告招牌",
+   "qty": 1,
+   "unit": "座",
+   "unit_price": 24000,
+   "note": ""
+  }
+ ],
+ "equipment_to_buy": [
+  {
+   "item": "四門冷藏冰箱",
+   "qty": 1,
+   "unit": "台",
+   "unit_price": 68000,
+   "note": "汰換二手冰箱",
+   "quote": {
+    "title": "安心早餐店",
+    "online": false
+   }
+  },
+  {
+   "item": "自動封口機",
+   "qty": 1,
+   "unit": "台",
+   "unit_price": 32000,
+   "note": "",
+   "quote": {
+    "title": "安心早餐店",
+    "online": false
+   }
+  }
+ ],
+ "working_capital": [
+  {
+   "item": "店面租金",
+   "qty": 1,
+   "unit": "式",
+   "unit_price": 22000,
+   "note": "",
+   "category": "rent",
+   "months": 3,
+   "proof": "租約"
+  },
+  {
+   "item": "員工薪資",
+   "qty": 1,
+   "unit": "人",
+   "unit_price": 30000,
+   "note": "",
+   "category": "salary",
+   "months": 3,
+   "proof": "薪資轉帳證明"
+  },
+  {
+   "item": "食材進貨",
+   "qty": 1,
+   "unit": "式",
+   "unit_price": 70000,
+   "note": "",
+   "category": "purchase",
+   "months": 3,
+   "proof": "過去進貨單據"
+  }
+ ],
+ "loan": {
+  "amount": 466000,
+  "years": 7,
+  "bank": "臺灣土地銀行",
+  "branch": "範例",
+  "purpose_text": "汰換容量不足的二手冰箱，並添購封口機縮短飲品出餐時間；週轉金支應 3 個月租金、薪資與食材。預計可承接附近公司的團體早餐訂單。"
+ },
+ "plan": {
+  "products": "1. 中式蛋餅、飯糰（約占營收 50%）：35–65 元\n2. 西式漢堡、吐司（約 30%）：40–75 元\n3. 飲品（約 20%）：20–45 元\n食材成本約 36%，毛利約 64%。",
+  "hours": "週二至週日 06:00–12:00，週一公休；平日尖峰為 07:00–08:30，以上班族與學生為主。",
+  "customers": "現有客人以附近住戶、學生與上班族為主；已固定供應 1 家公司的週五早餐，正在洽談附近 2 家公司的團體訂單。",
+  "partnership": "負責人陳安心負責內場製作、採購與財務；共同經營者黃小青負責外場、線上點餐與社群行銷，兩人每日都在店內實際工作。",
+  "market": "目標客群為店面周邊的上班族與學生；參考鄰近同業行情定價；以門市、電話與線上預訂銷售，並用社群和地圖評論推廣；和同業的差別是餅皮現擀，可預訂團體餐。",
+  "outlook": "第 1 年更新冰箱與封口機，穩定供應團體早餐；第 2 年增加 3 家公司客戶；第 3 年評估延長營業時段。寒暑假學生減少時，以公司團體訂單補足；食材漲價時調整品項組合。",
+  "repayment": "預估第 1 年營業利潤共 498,400 元，平均每月約 41,533 元；本貸款每月還款約 6,036 元，利潤約為還款的 6.9 倍，另可負擔機車分期每月 3,000 元，能以營業收入按月攤還本息。",
+  "autobiography": "高職畢業後長期從事早餐工作，擔任連鎖早餐店店長 14 年，熟悉備料、排班與成本控管，並取得中式麵食加工丙級技術士證。\n115 年離職後，和前同事一起開設安心早餐店，希望做出現擀餅皮的特色。\n獲得貸款後會先更新冰箱與封口機，提高團體訂單的供應量，再逐步增加公司客戶。"
+ }
+}

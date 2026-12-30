@@ -1,5 +1,10 @@
 {
-  "rules_checked": "115-12-18",
+  "rules_checked": "115-12-30",
+  "rate": {
+    "annual": 0.0242,
+    "as_of": "115-12-23",
+    "source": "https://beboss.wda.gov.tw/cp.aspx?n=28"
+  },
   "laws": [
     {
       "id": "micro",

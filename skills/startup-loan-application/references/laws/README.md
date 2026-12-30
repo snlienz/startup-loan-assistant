@@ -14,6 +14,7 @@
 ## 欄位說明
 
 - `rules_checked`：`rules.md` 最後一次依法規全文核對的日期（民國年）。`validate.py`、`checklist.py` 和對使用者說明的查核日期都讀這個欄位。**只有實際核對過 rules.md 才更新它**，單純重新擷取法規不算。
+- `rate`：官網貸款介紹頁範例的年利率與日期，由 `laws.py snapshot` 自動更新。`validate.py` 的預設利率讀這個欄位。利率是機動的，送件前要再確認。
 - `laws[].amended`：程式從沿革最後一筆自動取出的修正日期。
 - `laws[].effective`：生效日，手動填寫（各法規寫法不一，就保辦法的施行日寫在最後一條）。
 - `laws[].sha256`：去掉所有空白後，沿革加上全文的 SHA-256。用來判斷條文有沒有變動，不看網頁的「更新日期」。
@@ -26,15 +27,15 @@ cd skills/startup-loan-application
 python3 scripts/laws.py snapshot
 ```
 
-- 結束代碼 0：條文沒有變動。
-- 結束代碼 1：有法規變動，已覆寫對應的 `.md`，照下一節處理。
+- 結束代碼 0：條文與利率都沒有變動。
+- 結束代碼 1：有變動。只有利率變動時，`laws.json` 已自動更新，不用改其他檔案；條文變動時，已覆寫對應的 `.md`，照下一節處理。
 - 結束代碼 2：擷取失敗，可能是網路問題，或 beboss 網站改了版型，要修 `laws.py` 的 `parse()`。
 
 ## 法規修正時的步驟
 
 1. 執行 `python3 scripts/laws.py snapshot`，再用 `git diff references/laws/` 看改了哪幾條。
 2. 依變動的條文更新 `rules.md`。目前只有「額度說明」標了條號，其他規則請用關鍵字（例如「十八小時」「五人」）在 rules.md 裡找對應段落，順手補上條號。
-3. 如果額度、利率、員工數等數字改了，同步更新 `scripts/validate.py` 開頭的常數，並跑一次 `examples/` 的四個案例，確認結果和 skills/README.md 的預期相同。
+3. 如果額度、員工數等數字改了，同步更新 `scripts/validate.py` 開頭的常數，並跑一次 skills/README.md 的自動測試。
 4. 更新 `laws.json`：
    - 填入新的 `effective`。
    - 把 `rules_checked` 改成今天的民國日期。

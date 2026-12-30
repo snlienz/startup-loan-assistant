@@ -4,8 +4,7 @@
   "application_date": "2026-12-20",
   "privacy_mode": "placeholder",
   "is_additional_loan": false,
-  "prior_loans": [],
-  "interest_rate": 0.02295
+  "prior_loans": []
  },
  "business": {
   "name": "毛孩美容坊",
@@ -197,6 +196,7 @@
  },
  "debts": {
   "credit_report_date": "2026-12-05",
+  "credit_issues": [],
   "none": false,
   "items": [
    {

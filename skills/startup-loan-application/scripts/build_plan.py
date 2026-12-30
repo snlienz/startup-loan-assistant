@@ -15,7 +15,7 @@ import re
 import sys
 from datetime import date
 
-from validate import age_on, finance_summary, funding_summary
+from validate import PAID_IN_FULL, age_on, finance_summary, funding_summary
 
 UNEMP = {
     "micro": ["未滿1個月", "1個月以上未滿6個月", "6個月以上未滿1年", "1年以上未滿3年", "3年以上"],
@@ -316,9 +316,14 @@ def build(data):
         for it in debts.get("items", []):
             if it["kind"] == "政府貸款":
                 continue
+            if it["kind"] == "其他":     # 「其他」在範本多處出現，用後面的空格與「金額」辨認借貸這一欄
+                P.add("check", option_re=r"其他[ 　]+，金額")
+                P.add("fill_blanks", anchor_re=r"■其他(?=[ 　]+，金額)", blank=r"[ 　]{2,}",
+                      values=[it["name"], money(it["amount"]), it.get("purpose", ""), money(it["monthly"])])
+                continue
             anchor, fields = DEBT_ANCHOR[it["kind"]]
             P.add("check", option=anchor.split("，")[0])
-            vals = [money(it[f]) if f in ("amount", "monthly") else it.get(f, "") for f in fields]
+            vals = [money(it[f]) if f in ("amount", "monthly") and it[f] != PAID_IN_FULL else it.get(f, "") for f in fields]
             P.add("fill_blanks", anchor=anchor, blank=r"[ 　]{2,}", values=vals)
 
     # ---------- 現有設備與尚需資金 ----------

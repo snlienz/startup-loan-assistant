@@ -1,11 +1,11 @@
 """從勞動力發展署「微型創業鳳凰」網站（beboss）擷取三種創業貸款的法規全文，存成 Markdown，並更新版本清單。
 
 用法：
-    python3 scripts/laws.py snapshot            # 擷取全部法規，覆寫 references/laws/*.md，更新 laws.json
+    python3 scripts/laws.py snapshot            # 擷取全部法規與官網公布的利率，覆寫 references/laws/*.md，更新 laws.json
     python3 scripts/laws.py snapshot micro ei   # 只擷取指定的貸款種類
     python3 scripts/laws.py show                # 列出清單裡的版本資訊，不連網
 
-結束代碼：0＝條文與清單記錄相同；1＝有法規條文變動（已覆寫檔案，請用 git diff 檢視並更新 rules.md）；2＝擷取失敗。
+結束代碼：0＝條文、利率與清單記錄相同；1＝有條文或利率變動（已更新檔案，請用 git diff 檢視；條文變動要更新 rules.md）；2＝擷取失敗。
 
 條文變動以「去掉所有空白後的全文 SHA-256」判斷，不看網頁上的更新日期（那個日期常常變動，條文卻沒改）。
 法規修正後的處理步驟見 references/laws/README.md。
@@ -84,6 +84,16 @@ def parse(page):
     return history, articles
 
 
+def parse_rate(page):
+    """從貸款介紹頁的範例取出 (年利率小數, 民國日期)，例：「115年12月23日郵政儲金…計為年息2.42％」→ (0.0242, "115-12-23")。"""
+    text = re.sub(r"\s+", "", html.unescape(re.sub(r"<[^>]+>", "", page)))
+    m = re.search(r"(\d+)年(\d+)月(\d+)日郵政儲金2年期定期儲金機動利率為.{0,60}?計為年息([\d.]+)[％%]", text)
+    if not m:
+        raise ValueError("頁面找不到利率範例，網站文字可能改了")
+    y, mo, d = (int(g) for g in m.groups()[:3])
+    return round(float(m.group(4)) / 100, 6), f"{y}-{mo:02d}-{d:02d}"
+
+
 def digest(history, articles):
     text = "".join(history) + "".join(no + art for no, art in articles)
     return hashlib.sha256(re.sub(r"\s+", "", text).encode("utf-8")).hexdigest()
@@ -138,18 +148,29 @@ def snapshot(ids):
             print(f"△ {law['id']}：條文有變動（最新修正 {law['amended']}），請 git diff references/laws/{law['file']}")
         else:
             print(f"✓ {law['id']}：{'首次擷取' if not old else '條文未變動'}（最新修正 {law['amended']}，{len(articles)} 條／點）")
+    rate = manifest["rate"]
+    rate_changed = False
+    try:
+        annual, as_of = parse_rate(fetch(rate["source"]))
+        rate_changed = annual != rate["annual"]
+        print(f"{'△' if rate_changed else '✓'} 利率：{annual * 100:.3f}%（{as_of}）" + (f"，原為 {rate['annual'] * 100:.3f}%" if rate_changed else "，未變動"))
+        rate["annual"], rate["as_of"] = annual, as_of
+    except Exception as e:
+        failed.append("rate")
+        print(f"✗ 利率：擷取失敗（{e}）")
     MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if failed:
         return 2
     if changed:
         print("\n有法規變動：依 references/laws/README.md 的步驟更新 rules.md、validate.py，再更新 laws.json 的 rules_checked。")
         return 1
-    return 0
+    return 1 if rate_changed else 0
 
 
 def show():
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     print(f"rules.md 最後依條文核對：{manifest['rules_checked']}")
+    print(f"年利率：{manifest['rate']['annual'] * 100:.3f}%（{manifest['rate']['as_of']} 官網範例，機動利率）")
     for law in manifest["laws"]:
         print(f"- {law['id']}：{law['name']}，最新修正 {law.get('amended')}，擷取 {law.get('snapshot')}")
     for form in manifest["forms"]:
