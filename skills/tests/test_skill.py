@@ -23,7 +23,8 @@ import validate as v  # noqa: E402
 
 try:
     from docx import Document
-    from docx_ops import W_P, apply_ops, para_text
+    from docx.oxml.ns import qn
+    from docx_ops import W_P, W_R, apply_ops, para_text, run_text
 except ImportError:
     Document = None
 
@@ -169,6 +170,12 @@ class FillForms(Base):
             self.skipTest("找不到範本")
         doc = Document(str(found[0]))
         self.assertEqual(apply_ops(doc, build_plan.build(data)), [])
+        for r in doc.element.body.iter(W_R):
+            if run_text(r).strip():
+                self.assertIsNone(r.find(qn("w:rPr") + "/" + qn("w:highlight")), f"填入的字有螢光標示：{run_text(r)[:20]}")
+            color = r.find(qn("w:rPr") + "/" + qn("w:color"))
+            if run_text(r).strip() and color is not None:
+                self.assertNotEqual(color.get(qn("w:val")), "FF0000", f"填入的字是紅色：{run_text(r)[:20]}")
         return "\n".join(para_text(p) for p in doc.element.body.iter(W_P))
 
     def test_all_forms_with_other_debt(self):

@@ -97,6 +97,15 @@ def _new_run_like(p):
     return r
 
 
+def _drop_format(r, *tags):
+    """移除 run 上指定的格式標籤，例如 w:color。"""
+    rpr = r.find(qn("w:rPr"))
+    for tag in tags:
+        el = None if rpr is None else rpr.find(qn(tag))
+        if el is not None:
+            rpr.remove(el)
+
+
 def replace_span(p, start, end, new_text):
     """把段落文字 [start, end) 換成 new_text，保留起點所在 run 的格式。"""
     runs = para_runs(p)
@@ -117,7 +126,10 @@ def replace_span(p, start, end, new_text):
     if first is None:
         r = _new_run_like(p)
         _set_run_text(r, new_text)
+        _drop_format(r, "w:color", "w:highlight")
         return
+    if new_text.strip():
+        _drop_format(first, "w:color", "w:highlight")      # 官方範本有些空格藏了紅字或黃色螢光，填入的內容要用一般黑字
     _match_prev_size(runs, first)
 
 
@@ -155,7 +167,9 @@ def set_para_text(p, text):
     if runs:
         replace_span(p, 0, len(para_text(p)), text)
     else:
-        _set_run_text(_new_run_like(p), text)
+        r = _new_run_like(p)
+        _set_run_text(r, text)
+        _drop_format(r, "w:color", "w:highlight")
 
 
 def set_cell_text(tc, text):
@@ -391,7 +405,10 @@ def op_lines_below(body, op):
         raise FillError(f"「{op['label']}」下方沒有空白列")
     chunks = lines[:len(rows) - 1] + ["\n".join(lines[len(rows) - 1:])] if len(lines) > len(rows) else lines
     for row, text in zip(rows, chunks):
-        set_cell_text(row_cells(row)[0], text)
+        cell = row_cells(row)[0]
+        set_cell_text(cell, text)
+        for r in cell.iter(W_R):        # 各欄格式一致：部分欄位的空白列帶底線，內文不需要
+            _drop_format(r, "w:u")
 
 
 def op_next_para(body, op):
