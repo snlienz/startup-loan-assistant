@@ -10,15 +10,18 @@
 
 ### 安裝到 claude.ai
 
-1. 打包：
-
-   ```bash
-   cd skills && zip -r ../dist/startup-loan-application.zip startup-loan-application -x '*/__pycache__/*' '*.DS_Store'
-   ```
-
-2. 到 claude.ai「設定 → 功能（Capabilities）」，確認已開啟程式碼執行。
-3. 在 Skills 區上傳 zip。組織帳號可由管理員統一安裝。
+1. 從 [Releases](https://github.com/snlienz/startup-loan-assistant/releases/latest) 下載 `startup-loan-application.zip`，不用解壓縮。
+2. 在 Claude 的設定裡，開啟「程式碼執行」（Code execution and file creation）。
+3. 到 [Skills 頁面](https://claude.ai/customize/skills/yours)上傳 zip。組織帳號可由管理員統一安裝。
 4. 開新對話，輸入例如「我想申請微型創業鳳凰貸款」即可啟動。
+
+按鈕名稱可能隨 Claude 更新而不同，以[官方說明](https://support.claude.com/en/articles/12512180-use-skills-in-claude)為準。
+
+修改 skill 後要自行打包時：
+
+```bash
+mkdir -p dist && cd skills && rm -f ../dist/startup-loan-application.zip && zip -r ../dist/startup-loan-application.zip startup-loan-application -x '*/__pycache__/*' '*.DS_Store'
+```
 
 ### 目錄
 

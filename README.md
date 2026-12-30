@@ -21,7 +21,14 @@
 | [`skills/startup-loan-application/`](skills/startup-loan-application/) | skill 本體：流程規則、法規快照、驗證與填寫程式、測試案例 |
 | [`申請書/`](申請書/) | 官網下載的三種申請書 .docx，以及三份申請書的比對筆記 |
 | [`範本/`](範本/) | 105 年版申請書的書寫範例 PDF，只當歷史參考 |
+| [`影片/`](影片/) | 教學影片的旁白稿、分鏡與說明欄文字 |
 
 ## 開始使用
 
-安裝到 claude.ai、執行測試案例、規則更新步驟，都寫在 [skills/README.md](skills/README.md)。
+1. 下載 [startup-loan-application.zip](https://github.com/snlienz/startup-loan-assistant/releases/latest/download/startup-loan-application.zip)，不用解壓縮。
+2. 在 Claude 的設定裡，開啟「程式碼執行」（Code execution and file creation）。
+3. 到 [Skills 頁面](https://claude.ai/customize/skills/yours)上傳這個 zip。免費方案也可以用。
+4. 到[官網下載專區](https://beboss.wda.gov.tw/News.aspx?n=141&sms=9113)下載最新版的申請書。
+5. 開一個新對話，輸入「我想申請微型創業鳳凰貸款」。
+
+自行打包、執行測試案例、規則更新步驟，寫在 [skills/README.md](skills/README.md)。
